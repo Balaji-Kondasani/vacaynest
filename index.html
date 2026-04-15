@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VacayNest | Find your perfect stay</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html">
+          <span class="brand-logo">V</span>
+          <span>VacayNest</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <div class="nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="listings.html">Listings</a>
+          <a href="trips.html">My Trips</a>
+          <a href="login.html">Login / Signup</a>
+          <button id="darkModeToggle" class="btn btn-ghost" type="button">Dark</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="tag">Curated vacation homes</p>
+            <h1>Find your next unforgettable getaway</h1>
+            <p class="subtext">
+              Explore beautiful homes, cabins, and city apartments across top destinations.
+            </p>
+            <form id="heroSearchForm" class="search-bar card">
+              <label>
+                Location
+                <input name="location" type="text" placeholder="Where are you going?" />
+              </label>
+              <label>
+                Check-in
+                <input name="checkin" type="date" />
+              </label>
+              <label>
+                Check-out
+                <input name="checkout" type="date" />
+              </label>
+              <label>
+                Guests
+                <input name="guests" type="number" min="1" max="16" placeholder="2" />
+              </label>
+              <button class="btn btn-primary" type="submit">Search</button>
+            </form>
+          </div>
+          <div class="hero-image card"></div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading">
+          <h2>Browse by category</h2>
+          <a href="listings.html" class="text-link">See all stays</a>
+        </div>
+        <div id="categoryCards" class="category-grid"></div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading">
+          <h2>Featured stays</h2>
+          <a href="listings.html" class="text-link">View all listings</a>
+        </div>
+        <div id="featuredListings" class="card-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 VacayNest. Crafted for modern travelers.</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="listings.html">Listings</a>
+          <a href="trips.html">My Trips</a>
+          <a href="login.html">Account</a>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

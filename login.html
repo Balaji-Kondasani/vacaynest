@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VacayNest | Login & Signup</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="auth">
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html"><span class="brand-logo">V</span><span>VacayNest</span></a>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="listings.html">Listings</a>
+          <a href="trips.html">My Trips</a>
+          <a href="login.html" class="active">Login / Signup</a>
+          <button id="darkModeToggle" class="btn btn-ghost" type="button">Dark</button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container section auth-wrap">
+      <section class="auth-card card">
+        <div class="auth-tabs">
+          <button class="tab-btn active" data-tab="login">Login</button>
+          <button class="tab-btn" data-tab="signup">Signup</button>
+        </div>
+
+        <form id="loginForm" class="auth-form active">
+          <h1>Welcome back</h1>
+          <label>
+            Email
+            <input name="email" type="email" required placeholder="you@example.com" />
+            <span id="loginEmailError" class="field-error"></span>
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" required placeholder="********" />
+            <span id="loginPasswordError" class="field-error"></span>
+          </label>
+          <button class="btn btn-primary" type="submit">Login</button>
+        </form>
+
+        <form id="signupForm" class="auth-form">
+          <h1>Create account</h1>
+          <label>
+            Full name
+            <input name="fullName" type="text" required placeholder="John Doe" />
+            <span id="signupNameError" class="field-error"></span>
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" required placeholder="you@example.com" />
+            <span id="signupEmailError" class="field-error"></span>
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" required placeholder="Create password" />
+            <span id="signupPasswordError" class="field-error"></span>
+          </label>
+          <button class="btn btn-primary" type="submit">Signup</button>
+        </form>
+        <p id="authFeedback" class="auth-feedback"></p>
+        <button id="signoutBtn" class="btn btn-ghost" type="button">Sign out</button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 VacayNest. Crafted for modern travelers.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VacayNest | Listings</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="listings">
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html"><span class="brand-logo">V</span><span>VacayNest</span></a>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="listings.html" class="active">Listings</a>
+          <a href="trips.html">My Trips</a>
+          <a href="login.html">Login / Signup</a>
+          <button id="darkModeToggle" class="btn btn-ghost" type="button">Dark</button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container section">
+      <div class="section-heading">
+        <h1>Find Your Stay</h1>
+      </div>
+      <section class="filters card">
+        <label>
+          Search location
+          <input id="searchLocation" type="text" placeholder="e.g. Bali, Lisbon" />
+        </label>
+        <label>
+          Category
+          <select id="filterCategory">
+            <option value="">All categories</option>
+          </select>
+        </label>
+        <label>
+          Max price
+          <input id="filterPrice" type="range" min="80" max="600" value="600" />
+          <span id="priceValue">$600</span>
+        </label>
+        <button id="clearFilters" class="btn btn-ghost" type="button">Clear filters</button>
+      </section>
+      <div id="listingsResults" class="card-grid listing-grid"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 VacayNest. Crafted for modern travelers.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
